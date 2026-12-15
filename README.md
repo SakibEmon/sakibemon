@@ -12,6 +12,8 @@ I'm an Educational Technology engineer from Bangladesh. I like building things t
 - Contributing to open source, one genuine fix at a time
 - Exploring how AI can make learning more personal
 
+<img src="https://leetcard.jacoblin.cool/sakibemon?theme=light&ext=activity" alt="LeetCode stats" height="170" />
+
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=SakibEmon&show_icons=true&hide_border=true" alt="GitHub stats" height="150" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SakibEmon&layout=compact&hide_border=true" alt="Top languages" height="150" />

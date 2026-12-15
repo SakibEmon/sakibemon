@@ -3,12 +3,12 @@
 I'm an Educational Technology engineer from Bangladesh. I like building things that help people learn, and I spend a lot of time on algorithms and data structures — currently on a daily problem-solving streak on [LeetCode](https://leetcode.com/u/sakibemon/).
 
 **What I'm working with**
-- Python, C++ and Dart for problem solving
+- Python, C++ and Dart for problem-solving
 - Next.js and FastAPI for web projects
 - Interested in machine learning for education; co-authored a conference paper on transformer-based weather prediction with explainable AI
 
 **Currently**
-- Solving LeetCode problems every day and collecting study-plan badges
+- Solving LeetCode problems every day
 - Contributing to open source, one genuine fix at a time
 - Exploring how AI can make learning more personal
 
